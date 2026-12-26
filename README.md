@@ -8,10 +8,12 @@
 
 *「Java 版发新版本了 / 官网发新闻了」→ 自动用中文要点总结 → 推到你群里。*
 
-![version](https://img.shields.io/badge/version-1.0.0-2f6feb?style=flat-square)
+![version](https://img.shields.io/badge/version-1.0.1-2f6feb?style=flat-square)
 ![AstrBot](https://img.shields.io/badge/AstrBot-plugin-4c8f2c?style=flat-square)
 ![python](https://img.shields.io/badge/python-3.12-3776ab?style=flat-square&logo=python&logoColor=white)
 ![license](https://img.shields.io/badge/license-MIT-green?style=flat-square)
+
+[📜 更新日志](CHANGELOG.md) · [📦 安装](#-安装) · [🎮 命令](#-命令)
 
 </div>
 
@@ -126,7 +128,10 @@ astrbot_plugin_mcjava_news/
 ├── config.schema.json   # 配置表单（新版）
 ├── _conf_schema.json    # 配置表单（旧名兼容）
 ├── requirements.txt
-├── assets/logo.svg      # Logo
+├── logo.png             # 插件市场图标（AstrBot Cloud 从仓库根读取）
+├── CHANGELOG.md         # 更新日志
+├── LICENSE              # MIT
+├── assets/logo.svg      # Logo 矢量源
 └── README.md
 ```
 

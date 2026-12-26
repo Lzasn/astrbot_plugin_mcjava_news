@@ -1,6 +1,6 @@
 name: astrbot_plugin_mcjava_news
 author: Lzasn
-version: "1.0.0"
+version: "1.0.1"
 desc: |-
   Minecraft: Java Edition 官方更新与新闻推送。
   定时抓取 Mojang 官方启动器内容接口的 Java 版更新日志（快照 / 预发布 / 候选版 / 正式版）与 Java 版官方新闻，
