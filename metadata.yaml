@@ -8,6 +8,8 @@ desc: |-
   指令：/mcje_news | /mcje_list | /mcje_article | /mcje_bind | /mcje_unbind | /mcje_check | /mcje_status | /mcje_test | /mcje_help
 display_name: MC Java 更新推送
 short_desc: Minecraft Java 版官方更新/新闻 + AI 总结推送
+repo: https://github.com/Lzasn/astrbot_plugin_mcjava_news
+social_link: https://github.com/Lzasn
 category: utility
 tags:
   - Minecraft
