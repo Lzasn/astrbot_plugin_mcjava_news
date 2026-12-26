@@ -1,0 +1,81 @@
+{
+  "enabled": {
+    "type": "bool",
+    "description": "启用自动检查与推送（关闭后仍可用 /mcje_check 手动检查）",
+    "default": true
+  },
+  "check_interval_minutes": {
+    "type": "int",
+    "description": "自动检查间隔（分钟）",
+    "default": 5,
+    "slider": {
+      "min": 1,
+      "max": 120,
+      "step": 1
+    }
+  },
+  "watch_snapshot": {
+    "type": "bool",
+    "description": "推送快照（Snapshot / 预发布版 / 候选版）更新",
+    "default": true
+  },
+  "watch_release": {
+    "type": "bool",
+    "description": "推送正式版（Release）更新",
+    "default": true
+  },
+  "watch_java_news": {
+    "type": "bool",
+    "description": "推送 Minecraft: Java Edition 官方新闻",
+    "default": true
+  },
+  "news_limit_per_check": {
+    "type": "int",
+    "description": "每次检查最多推送的新闻条数",
+    "default": 3,
+    "slider": {
+      "min": 1,
+      "max": 10,
+      "step": 1
+    }
+  },
+  "llm_provider_id": {
+    "type": "string",
+    "description": "用于 AI 总结的对话模型（留空 = 使用接收会话当前的对话模型）",
+    "default": "",
+    "_special": "select_provider"
+  },
+  "max_patch_chars": {
+    "type": "int",
+    "description": "发给模型的更新日志正文最大字符数",
+    "default": 12000,
+    "slider": {
+      "min": 2000,
+      "max": 40000,
+      "step": 1000
+    }
+  },
+  "summary_prompt_extra": {
+    "type": "text",
+    "description": "附加给 AI 的额外要求（可选，附加在总结提示词末尾）",
+    "default": ""
+  },
+  "attach_image": {
+    "type": "bool",
+    "description": "推送时附带官方配图（平台不支持图片时请关闭）",
+    "default": false
+  },
+  "article_lang": {
+    "type": "string",
+    "description": "原文链接语言",
+    "default": "zh-hans",
+    "options": [
+      "zh-hans",
+      "en-us"
+    ],
+    "labels": [
+      "简体中文",
+      "English"
+    ]
+  }
+}

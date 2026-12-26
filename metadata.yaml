@@ -1,0 +1,17 @@
+name: astrbot_plugin_mcjava_news
+author: Lzasn
+version: "1.0.0"
+desc: |-
+  Minecraft: Java Edition 官方更新与新闻推送。
+  定时抓取 Mojang 官方启动器内容接口的 Java 版更新日志（快照 / 预发布 / 候选版 / 正式版）与 Java 版官方新闻，
+  用大模型生成中文要点总结后推送到已绑定的群聊或私聊。
+  指令：/mcje_news | /mcje_list | /mcje_article | /mcje_bind | /mcje_unbind | /mcje_check | /mcje_status | /mcje_test | /mcje_help
+display_name: MC Java 更新推送
+short_desc: Minecraft Java 版官方更新/新闻 + AI 总结推送
+category: utility
+tags:
+  - Minecraft
+  - Java
+  - 更新推送
+  - 新闻
+  - AI总结
